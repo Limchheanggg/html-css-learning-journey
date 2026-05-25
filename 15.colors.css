@@ -1,0 +1,15 @@
+body{
+    background-color: hsl(0, 0%, 90%);
+}
+#p1{
+    background-color: tomato;
+}
+#p2{
+    background-color: rgb(79, 61, 169);
+}
+#p3{
+    background-color: #59ff5f;
+}
+#p4{
+    background-color: hsl(335, 100%, 50%);
+}

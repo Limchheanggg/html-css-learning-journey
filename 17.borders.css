@@ -1,0 +1,13 @@
+h1{
+    border: 3px solid hsl(0, 72%, 41%);
+    border-radius: 10px;
+}
+p{
+    border-top:3px solid hsl(194, 72%, 50%);
+    border-bottom:3px solid hsl(305, 67%, 48%);
+    border-left:3px solid hsl(153, 68%, 41%);
+    border-right:3px solid hsl(59, 70%, 41%);
+
+    border-radius: 10px;
+}
+

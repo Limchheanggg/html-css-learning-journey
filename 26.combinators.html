@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Combinators</title>
+    <link rel="stylesheet" href="26.combinators.css">
+</head>
+<body>
+    <div id="container">
+        <p>This is #1</p>
+        <p>This is #2</p>
+        <div>
+            <p>This is #3</p>    
+        </div>
+    </div>
+    <p>This is #4</p>
+    <p>This is #5</p>
+</body>
+</html> 
+<!-- 
+    CSS Combinators = Explain the relationship between selectors
+
+    1. Space ( )  → Descendant Selector
+       - Selects all elements that are descendants (inside) of another element
+       - Example: div p     → All <p> inside <div> (no matter how deep)
+
+    2. >          → Child Selector
+       - Selects only direct children
+       - Example: div > p   → Only <p> that are direct children of <div>
+
+    3. ~          → General Sibling Selector
+       - Selects all siblings that come after the first element
+       - Example: h2 ~ p    → All <p> that are siblings after <h2>
+
+    4. +          → Adjacent Sibling Selector
+       - Selects only the immediate next sibling
+       - Example: h2 + p    → Only the <p> that comes right after <h2>
+-->

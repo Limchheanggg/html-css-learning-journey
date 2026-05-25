@@ -1,0 +1,41 @@
+/* ====================== 
+   PSEUDO-CLASSES 
+   ====================== */
+
+/* Link States - Best order */
+a:link {
+    color: aqua;
+}
+
+a:visited {
+    color: goldenrod;
+}
+
+a:hover {
+    color: brown;
+}
+
+a:active {
+    color: green;
+    font-size: 1.1em;
+}
+
+/* List Items Hover */
+li:hover {
+    color: pink;
+}
+
+li:not(:hover) {
+    color: gray;
+}
+
+/* Show hidden paragraph on hover */
+#greeting p {
+    background-color: lightgreen;
+    padding: 10px;
+    display: none;           /* Hidden by default */
+}
+
+#greeting:hover p {
+    display: block;          /* Show when hover on parent */
+}

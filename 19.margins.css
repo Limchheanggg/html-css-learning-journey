@@ -1,0 +1,17 @@
+body{
+    margin:0px
+
+}
+.box{
+    border: 5px solid;
+    font-size: 5em;
+    width: 250px;
+    height: 250px;
+    margin: auto;
+}
+#box1{
+    background-color: rgb(51, 111, 189);
+}
+#box2{
+    background-color: rgb(213, 103, 103);
+}

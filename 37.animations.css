@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+/* Container */
+.container {
+    text-align: center;
+}
+
+/* Box Styling */
+.box {
+    width: 250px;
+    height: 250px;
+    background-color: hsl(0, 100%, 62%);
+    color: white;
+    font-size: 8em;
+    text-align: center;
+    line-height: 250px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    
+    /* Default Animation */
+    animation: slideLeft 2s ease-in-out;
+}
+
+/* ==================== ANIMATIONS ==================== */
+
+/* 1. Slide from Left */
+@keyframes slideLeft {
+    from { transform: translateX(-300%); }
+    to   { transform: translateX(0); }
+}
+
+/* 2. Slide from Right */
+@keyframes slideRight {
+    from { transform: translateX(300%); }
+    to   { transform: translateX(0); }
+}
+
+/* 3. Slide from Top */
+@keyframes slideUp {
+    from { transform: translateY(-300%); }
+    to   { transform: translateY(0); }
+}
+
+/* 4. Slide from Bottom */
+@keyframes slideDown {
+    from { transform: translateY(300%); }
+    to   { transform: translateY(0); }
+}
+
+/* 5. Rotate */
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}
+
+/* 6. Grow (Scale) */
+@keyframes grow {
+    0%   { transform: scale(0.3); }
+    100% { transform: scale(1); }
+}
+
+/* Hover Effects - Change Animation on Hover */
+.box:hover {
+    animation: grow 1s ease-in-out;
+    background-color: hsl(200, 100%, 60%);
+}

@@ -1,0 +1,20 @@
+.icons{
+
+    text-align: center;
+}
+.icons a{
+    text-decoration: none;
+    margin:20px;
+}
+.fa-solid.fa-house.fa-5x{
+    color:hsl(0,0%,66%)
+}
+.fa-brands.fa-youtube.fa-5x{
+    color:red
+}
+.fa-solid.fa-image.fa-5x{
+    color:hsl(0,0%,66%)
+}
+.fa-brands.fa-github.fa-5x{
+    color:purple;
+}

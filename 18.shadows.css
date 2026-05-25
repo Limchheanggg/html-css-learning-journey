@@ -1,0 +1,10 @@
+h1{
+    text-shadow: 3px 3px 5px rgb(213, 103, 103), -3px -3px 5px rgb(51, 111, 189);
+}
+
+#box1{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(51, 111, 189);
+    box-shadow: 10px 10px 5px rgb(213, 103, 103), -10px -10px 5px rgb(51, 111, 189);
+}
